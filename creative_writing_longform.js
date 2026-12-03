@@ -142,9 +142,12 @@ deepseek-v4.1-flash,74.0,6608,12.04,15.59,8.9,15.55,15.19,14.95,14.91,15.21,14.8
 claude-opus-5-5,84.6,6008,17.62,8.97,5.9,17.53,17.09,17.16,17.19,17.39,17.49,17.42,17.15,17.50
 gpt-6-sol,82.8,5642,25.40,7.92,8.0,16.71,16.56,16.56,16.46,16.54,16.36,16.52,16.54,16.29
 aion-3.5,82.1,6073,31.01,7.54,4.2,17.14,16.89,16.71,16.78,17.04,16.94,17.02,17.27,16.97
-*gemini-4-argon,80.9,7671,34.66,16.70,4.2,17.02,16.62,16.69,16.31,16.50,16.28,16.63,16.33,16.76
-*AlexWortega/Qwen3.8-27B-antislop,52.4,5420,2.39,28.57,18.5,14.27,12.52,10.86,9.29,8.78,7.87,7.43,8.32,9.66
-*kimi-k3.1-pro,79.9,7762,22.13,19.51,7.2,16.42,16.47,16.30,16.59,16.44,16.24,16.27,16.75,15.69`
+gemini-4-argon,80.9,7671,34.66,16.70,4.2,17.02,16.62,16.69,16.31,16.50,16.28,16.63,16.33,16.76
+AlexWortega/Qwen3.8-27B-antislop,52.4,5420,2.39,28.57,18.5,14.27,12.52,10.86,9.29,8.78,7.87,7.43,8.32,9.66
+kimi-k3.1-pro,79.9,7762,22.13,19.51,7.2,16.42,16.47,16.30,16.59,16.44,16.24,16.27,16.75,15.69
+*glm-5.4,79.8,6180,25.16,8.62,4.8,17.06,16.27,16.37,16.71,17.17,15.56,16.41,16.75,16.17
+*thinkingmachines/Inkling-2-Mini,31.4,21253,18.25,3.42,28.3,8.12,6.39,5.25,4.80,4.38,4.53,4.16,3.60,4.23
+*gemini-4-carbon,81.2,7194,37.16,16.74,4.0,17.07,16.92,16.56,16.58,16.45,16.26,16.42,16.62,16.97`
 
 // --- New Slop Data ---
 const slopData = `
@@ -154,8 +157,8 @@ const slopData = `
 <div class='slop-similar'>claude-fable-5-1 (distance=0.673)</div>
 <div class='slop-similar'>claude-opus-5-5 (distance=0.726)</div>
 <div class='slop-similar'>claude-fable-5 (distance=0.733)</div>
+<div class='slop-similar'>glm-5.4 (distance=0.734)</div>
 <div class='slop-similar'>muse-wonder (distance=0.738)</div>
-<div class='slop-similar'>aion-3.5 (distance=0.742)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -206,10 +209,10 @@ const slopData = `
 <h4>Most Similar To:</h4>
 <div class='slop-similar-section'>
 <div class='slop-similar'>claude-fable-5-1 (distance=0.730)</div>
+<div class='slop-similar'>glm-5.4 (distance=0.737)</div>
 <div class='slop-similar'>claude-opus-5 (distance=0.738)</div>
 <div class='slop-similar'>claude-fable-5 (distance=0.748)</div>
 <div class='slop-similar'>aion-3.5 (distance=0.752)</div>
-<div class='slop-similar'>ox-alpha (distance=0.753)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -236,7 +239,7 @@ const slopData = `
 <div class='slop-similar'>claude-opus-4-7 (distance=0.719)</div>
 <div class='slop-similar'>claude-opus-5 (distance=0.726)</div>
 <div class='slop-similar'>claude-opus-4-8 (distance=0.750)</div>
-<div class='slop-similar'>GLM-5.3 (distance=0.760)</div>
+<div class='slop-similar'>amazon/ergo-1.0 (distance=0.755)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -259,11 +262,11 @@ const slopData = `
 ##### claude-fable-5
 <h4>Most Similar To:</h4>
 <div class='slop-similar-section'>
+<div class='slop-similar'>glm-5.4 (distance=0.679)</div>
 <div class='slop-similar'>aion-3.5 (distance=0.693)</div>
 <div class='slop-similar'>GLM-5.3 (distance=0.695)</div>
 <div class='slop-similar'>ox-alpha (distance=0.717)</div>
 <div class='slop-similar'>claude-opus-4-8 (distance=0.717)</div>
-<div class='slop-similar'>kimi-k3 (distance=0.728)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -395,10 +398,10 @@ const slopData = `
 <h4>Most Similar To:</h4>
 <div class='slop-similar-section'>
 <div class='slop-similar'>GLM-5.3 (distance=0.676)</div>
+<div class='slop-similar'>glm-5.4 (distance=0.681)</div>
 <div class='slop-similar'>claude-fable-5 (distance=0.693)</div>
 <div class='slop-similar'>kimi-k3 (distance=0.716)</div>
 <div class='slop-similar'>claude-fable-5-1 (distance=0.739)</div>
-<div class='slop-similar'>claude-opus-5 (distance=0.742)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -449,10 +452,10 @@ const slopData = `
 <h4>Most Similar To:</h4>
 <div class='slop-similar-section'>
 <div class='slop-similar'>aion-3.5 (distance=0.676)</div>
+<div class='slop-similar'>glm-5.4 (distance=0.682)</div>
 <div class='slop-similar'>claude-fable-5 (distance=0.695)</div>
 <div class='slop-similar'>kimi-k3 (distance=0.720)</div>
 <div class='slop-similar'>claude-opus-4-8 (distance=0.734)</div>
-<div class='slop-similar'>ox-alpha (distance=0.736)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -526,14 +529,41 @@ const slopData = `
 <span class='slop-ngram-item'>could hear breathing (8)</span> <span class='slop-ngram-item'>tick tick tick (6)</span> <span class='slop-ngram-item'>like ten minutes (6)</span> <span class='slop-ngram-item'>said voice flat (6)</span> <span class='slop-ngram-item'>face get hot (5)</span> <span class='slop-ngram-item'>said voice cracked (5)</span> <span class='slop-ngram-item'>cold air came (5)</span> <span class='slop-ngram-item'>said yeah said (5)</span> <span class='slop-ngram-item'>said without looking (5)</span> <span class='slop-ngram-item'>put phone face (4)</span> <span class='slop-ngram-item'>closed even though (4)</span> <span class='slop-ngram-item'>hands shaking bad (4)</span> <span class='slop-ngram-item'>even though one (4)</span> <span class='slop-ngram-item'>made small sound (4)</span> <span class='slop-ngram-item'>flat one side (3)</span> <span class='slop-ngram-item'>every thirty seconds (3)</span> <span class='slop-ngram-item'>sat edge bed (3)</span> <span class='slop-ngram-item'>said voice sounded (3)</span> <span class='slop-ngram-item'>put hands flat (3)</span> <span class='slop-ngram-item'>hands still shaking (3)</span> <span class='slop-ngram-item'>came sharper meant (3)</span> <span class='slop-ngram-item'>felt face get (3)</span> <span class='slop-ngram-item'>though could see (3)</span>
 </div>
 
+##### gemini-4-carbon
+<h4>Most Similar To:</h4>
+<div class='slop-similar-section'>
+<div class='slop-similar'>gemini-4-argon (distance=0.708)</div>
+<div class='slop-similar'>gemini-3.8-flash (distance=0.780)</div>
+<div class='slop-similar'>gemini-3.5-flash (distance=0.822)</div>
+<div class='slop-similar'>moonshotai/Kimi-K2.6 (distance=0.853)</div>
+<div class='slop-similar'>gemini-3.1-pro-preview (distance=0.866)</div>
+</div>
+
+<h4>Top Repetitive Words</h4>
+<div class='slop-section-items'>
+<span class='slop-word-item'>whump</span> <span class='slop-word-item'>mudroom</span> <span class='slop-word-item'>oilcloth</span> <span class='slop-word-item'>rasped</span> <span class='slop-word-item'>hardpan</span> <span class='slop-word-item'>wheezed</span> <span class='slop-word-item'>clinked</span> <span class='slop-word-item'>lesabre</span> <span class='slop-word-item'>hasp</span> <span class='slop-word-item'>dishwater</span> <span class='slop-word-item'>murmured</span> <span class='slop-word-item'>panted</span> <span class='slop-word-item'>deadbolt</span> <span class='slop-word-item'>baseboard</span> <span class='slop-word-item'>grunted</span> <span class='slop-word-item'>wedged</span> <span class='slop-word-item'>linoleum</span> <span class='slop-word-item'>breastbone</span> <span class='slop-word-item'>floorboards</span> <span class='slop-word-item'>clattered</span> <span class='slop-word-item'>hissed</span> <span class='slop-word-item'>carhartt</span> <span class='slop-word-item'>unhurried</span> <span class='slop-word-item'>squinted</span> <span class='slop-word-item'>jamb</span> <span class='slop-word-item'>crusted</span> <span class='slop-word-item'>doorframe</span> <span class='slop-word-item'>tallow</span> <span class='slop-word-item'>creaked</span> <span class='slop-word-item'>stiffly</span> <span class='slop-word-item'>squinting</span> <span class='slop-word-item'>muttered</span> <span class='slop-word-item'>scrip</span> <span class='slop-word-item'>blotter</span> <span class='slop-word-item'>clunk</span> <span class='slop-word-item'>windbreaker</span> <span class='slop-word-item'>tinny</span> <span class='slop-word-item'>coveralls</span> <span class='slop-word-item'>ruts</span> <span class='slop-word-item'>cheekbone</span> <span class='slop-word-item'>unhooked</span> <span class='slop-word-item'>coir</span> <span class='slop-word-item'>spearmint</span> <span class='slop-word-item'>fogged</span> <span class='slop-word-item'>shavings</span> <span class='slop-word-item'>undershirt</span> <span class='slop-word-item'>padlock</span> <span class='slop-word-item'>wincing</span> <span class='slop-word-item'>winced</span> <span class='slop-word-item'>scuffed</span>
+</div>
+<h4>Top Repetitive Phrases</h4>
+<div class='slop-section-items'>
+<span class='slop-word-item'>twenty minutes ago (6)</span> <span class='slop-word-item'>two, three, four (6)</span> <span class='slop-word-item'>six feet away (5)</span> <span class='slop-word-item'>without looking back (4)</span> <span class='slop-word-item'>three hundred yards (4)</span> <span class='slop-word-item'>first time since (4)</span> <span class='slop-word-item'>two hundred yards (4)</span> <span class='slop-word-item'>ten minutes ago (3)</span> <span class='slop-word-item'>six years ago (3)</span> <span class='slop-word-item'>turned back toward (3)</span> <span class='slop-word-item'>onto one knee (3)</span> <span class='slop-word-item'>hooked two fingers (3)</span> <span class='slop-word-item'>Five minutes later (3)</span> <span class='slop-word-item'>door shut behind (3)</span> <span class='slop-word-item'>hard enough to crack (3)</span> <span class='slop-word-item'>half an inch toward (3)</span> <span class='slop-word-item'>mouth slightly open (3)</span> <span class='slop-word-item'>voice shaking slightly (2)</span> <span class='slop-word-item'>every ten minutes (2)</span> <span class='slop-word-item'>went dead quiet (2)</span> <span class='slop-word-item'>Behind his left elbow (2)</span> <span class='slop-word-item'>every twenty minutes (2)</span> <span class='slop-word-item'>rolled onto my side (2)</span> <span class='slop-word-item'>rolled onto her side (1)</span> <span class='slop-word-item'>Every twenty minutes (1)</span> <span class='slop-word-item'>behind your left elbow (1)</span> <span class='slop-word-item'>Six years ago (1)</span> <span class='slop-word-item'>behind his left elbow (1)</span> <span class='slop-word-item'>Every ten minutes (1)</span> <span class='slop-word-item'>went *clank-tink* into dead quiet (1)</span>
+</div>
+<h4>Top Bigrams</h4>
+<div class='slop-section-items'>
+<span class='slop-ngram-item'>half inch (37)</span> <span class='slop-ngram-item'>gon na (27)</span> <span class='slop-ngram-item'>straight across (17)</span> <span class='slop-ngram-item'>like wet (17)</span> <span class='slop-ngram-item'>one hand (14)</span> <span class='slop-ngram-item'>like somebody (13)</span> <span class='slop-ngram-item'>left knee (12)</span> <span class='slop-ngram-item'>straight onto (11)</span> <span class='slop-ngram-item'>got ta (9)</span> <span class='slop-ngram-item'>right heel (9)</span> <span class='slop-ngram-item'>dead quiet (9)</span> <span class='slop-ngram-item'>onto knees (9)</span> <span class='slop-ngram-item'>onto wet (8)</span> <span class='slop-ngram-item'>wet wool (8)</span> <span class='slop-ngram-item'>wool socks (8)</span> <span class='slop-ngram-item'>sideways across (8)</span> <span class='slop-ngram-item'>like someone (8)</span> <span class='slop-ngram-item'>passenger seat (8)</span> <span class='slop-ngram-item'>two heavy (8)</span> <span class='slop-ngram-item'>forty pounds (8)</span> <span class='slop-ngram-item'>fluorescent tube (7)</span> <span class='slop-ngram-item'>four clock (7)</span> <span class='slop-ngram-item'>electrical tape (7)</span> <span class='slop-ngram-item'>wool coat (7)</span> <span class='slop-ngram-item'>left elbow (7)</span> <span class='slop-ngram-item'>smelled faintly (7)</span> <span class='slop-ngram-item'>nobody spoke (7)</span> <span class='slop-ngram-item'>dirty dishwater (6)</span> <span class='slop-ngram-item'>sat wedged (6)</span> <span class='slop-ngram-item'>passenger door (6)</span>
+</div>
+<h4>Top Trigrams</h4>
+<div class='slop-section-items'>
+<span class='slop-ngram-item'>two three four (7)</span> <span class='slop-ngram-item'>twenty minutes ago (6)</span> <span class='slop-ngram-item'>six feet away (5)</span> <span class='slop-ngram-item'>first time since (4)</span> <span class='slop-ngram-item'>behind left elbow (4)</span> <span class='slop-ngram-item'>two hundred yards (4)</span> <span class='slop-ngram-item'>three hundred yards (4)</span> <span class='slop-ngram-item'>without looking back (4)</span> <span class='slop-ngram-item'>six years ago (4)</span> <span class='slop-ngram-item'>hard enough crack (3)</span> <span class='slop-ngram-item'>went dead quiet (3)</span> <span class='slop-ngram-item'>voice shaking slightly (3)</span> <span class='slop-ngram-item'>turned back toward (3)</span> <span class='slop-ngram-item'>onto one knee (3)</span> <span class='slop-ngram-item'>half inch toward (3)</span> <span class='slop-ngram-item'>said voice sounded (3)</span> <span class='slop-ngram-item'>every ten minutes (3)</span> <span class='slop-ngram-item'>every twenty minutes (3)</span> <span class='slop-ngram-item'>mouth slightly open (3)</span> <span class='slop-ngram-item'>rolled onto side (3)</span> <span class='slop-ngram-item'>five minutes later (3)</span> <span class='slop-ngram-item'>said voice came (3)</span> <span class='slop-ngram-item'>ten minutes ago (3)</span> <span class='slop-ngram-item'>door shut behind (3)</span> <span class='slop-ngram-item'>hooked two fingers (3)</span>
+</div>
+
 ##### gemini-4-argon
 <h4>Most Similar To:</h4>
 <div class='slop-similar-section'>
+<div class='slop-similar'>gemini-4-carbon (distance=0.708)</div>
 <div class='slop-similar'>gemini-3.8-flash (distance=0.766)</div>
 <div class='slop-similar'>gemini-3.5-flash (distance=0.809)</div>
 <div class='slop-similar'>moonshotai/Kimi-K2.6 (distance=0.846)</div>
 <div class='slop-similar'>gemini-3.1-pro-preview (distance=0.849)</div>
-<div class='slop-similar'>gemini-3-pro-preview (distance=0.857)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -560,7 +590,7 @@ const slopData = `
 <div class='slop-similar'>claude-sonnet-5 (distance=0.715)</div>
 <div class='slop-similar'>claude-fable-5 (distance=0.717)</div>
 <div class='slop-similar'>claude-fable-5-1 (distance=0.731)</div>
-<div class='slop-similar'>GLM-5.3 (distance=0.734)</div>
+<div class='slop-similar'>glm-5.4 (distance=0.734)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -637,11 +667,11 @@ const slopData = `
 ##### ox-alpha
 <h4>Most Similar To:</h4>
 <div class='slop-similar-section'>
+<div class='slop-similar'>glm-5.4 (distance=0.716)</div>
 <div class='slop-similar'>claude-fable-5 (distance=0.717)</div>
 <div class='slop-similar'>GLM-5.3 (distance=0.736)</div>
 <div class='slop-similar'>kimi-k3 (distance=0.741)</div>
 <div class='slop-similar'>aion-3.5 (distance=0.744)</div>
-<div class='slop-similar'>muse-wonder (distance=0.753)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -661,14 +691,41 @@ const slopData = `
 <span class='slop-ngram-item'>first time since (5)</span> <span class='slop-ngram-item'>looked long moment (5)</span> <span class='slop-ngram-item'>walked home long (4)</span> <span class='slop-ngram-item'>home long way (4)</span> <span class='slop-ngram-item'>something crossed face (4)</span> <span class='slop-ngram-item'>looked long time (4)</span> <span class='slop-ngram-item'>stopped started quieter (4)</span> <span class='slop-ngram-item'>hands flat table (4)</span> <span class='slop-ngram-item'>somehow made worse (3)</span> <span class='slop-ngram-item'>felt like agreeing (3)</span> <span class='slop-ngram-item'>came back empty (3)</span> <span class='slop-ngram-item'>nobody said anything (3)</span> <span class='slop-ngram-item'>read four times (3)</span> <span class='slop-ngram-item'>though could said (3)</span> <span class='slop-ngram-item'>exactly long enough (3)</span>
 </div>
 
+##### glm-5.4
+<h4>Most Similar To:</h4>
+<div class='slop-similar-section'>
+<div class='slop-similar'>claude-fable-5 (distance=0.679)</div>
+<div class='slop-similar'>aion-3.5 (distance=0.681)</div>
+<div class='slop-similar'>GLM-5.3 (distance=0.682)</div>
+<div class='slop-similar'>kimi-k3 (distance=0.710)</div>
+<div class='slop-similar'>ox-alpha (distance=0.716)</div>
+</div>
+
+<h4>Top Repetitive Words</h4>
+<div class='slop-section-items'>
+<span class='slop-word-item'>unhurried</span> <span class='slop-word-item'>lamplight</span> <span class='slop-word-item'>voss</span> <span class='slop-word-item'>doorframe</span> <span class='slop-word-item'>biro</span> <span class='slop-word-item'>hollis</span> <span class='slop-word-item'>shod</span> <span class='slop-word-item'>vane</span> <span class='slop-word-item'>hummed</span> <span class='slop-word-item'>wren</span> <span class='slop-word-item'>ledgers</span> <span class='slop-word-item'>knelt</span> <span class='slop-word-item'>ledger</span> <span class='slop-word-item'>arithmetic</span> <span class='slop-word-item'>spool</span> <span class='slop-word-item'>crouched</span> <span class='slop-word-item'>fiver</span> <span class='slop-word-item'>gulls</span> <span class='slop-word-item'>startle</span> <span class='slop-word-item'>nodded</span> <span class='slop-word-item'>certify</span> <span class='slop-word-item'>stair</span> <span class='slop-word-item'>pell</span> <span class='slop-word-item'>stillness</span> <span class='slop-word-item'>crates</span> <span class='slop-word-item'>biscuit</span> <span class='slop-word-item'>flinch</span> <span class='slop-word-item'>mourners</span> <span class='slop-word-item'>smelled</span> <span class='slop-word-item'>writ</span> <span class='slop-word-item'>she&#x27;d</span> <span class='slop-word-item'>drawer</span> <span class='slop-word-item'>cupboard</span> <span class='slop-word-item'>faintly</span> <span class='slop-word-item'>underlined</span> <span class='slop-word-item'>squared</span> <span class='slop-word-item'>ticked</span> <span class='slop-word-item'>stitched</span> <span class='slop-word-item'>folded</span> <span class='slop-word-item'>humming</span> <span class='slop-word-item'>mugs</span> <span class='slop-word-item'>pencil</span> <span class='slop-word-item'>pamphlet</span> <span class='slop-word-item'>forty</span> <span class='slop-word-item'>doorway</span> <span class='slop-word-item'>thumbnail</span> <span class='slop-word-item'>stood</span> <span class='slop-word-item'>leaned</span> <span class='slop-word-item'>harrow</span> <span class='slop-word-item'>who&#x27;d</span>
+</div>
+<h4>Top Repetitive Phrases</h4>
+<div class='slop-section-items'>
+<span class='slop-word-item'>first time since (6)</span> <span class='slop-word-item'>like a held breath (5)</span> <span class='slop-word-item'>looked like a man (5)</span> <span class='slop-word-item'>looked at it the way you look (4)</span> <span class='slop-word-item'>neither of us said (4)</span> <span class='slop-word-item'>thing nobody tells (4)</span> <span class='slop-word-item'>like a man reading (3)</span> <span class='slop-word-item'>looked at him for a long moment (3)</span> <span class='slop-word-item'>one last time (3)</span> <span class='slop-word-item'>Nobody said anything (3)</span> <span class='slop-word-item'>put his hand flat (2)</span> <span class='slop-word-item'>heart was going like (2)</span> <span class='slop-word-item'>heart going like (2)</span> <span class='slop-word-item'>Neither of us said (2)</span> <span class='slop-word-item'>thing anyone said (2)</span> <span class='slop-word-item'>looked at the both of them the way you look (1)</span> <span class='slop-word-item'>said, and heard himself say (1)</span> <span class='slop-word-item'>said nothing, and the nothing (1)</span> <span class='slop-word-item'>put the hand flat (1)</span> <span class='slop-word-item'>looked at her for a long moment (1)</span> <span class='slop-word-item'>first time in his life (1)</span> <span class='slop-word-item'>put her hand over her own mouth (1)</span> <span class='slop-word-item'>looked at it now the way you look (1)</span> <span class='slop-word-item'>thing anyone had said (1)</span> <span class='slop-word-item'>said nothing, because nothing (1)</span> <span class='slop-word-item'>looked at him a long moment (1)</span> <span class='slop-word-item'>put her hand over her mouth (1)</span> <span class='slop-word-item'>First time in my life (1)</span> <span class='slop-word-item'>took it the way you take (1)</span> <span class='slop-word-item'>asked me three questions (1)</span>
+</div>
+<h4>Top Bigrams</h4>
+<div class='slop-section-items'>
+<span class='slop-ngram-item'>like man (48)</span> <span class='slop-ngram-item'>said nothing (29)</span> <span class='slop-ngram-item'>one thing (21)</span> <span class='slop-ngram-item'>neither us (16)</span> <span class='slop-ngram-item'>want record (14)</span> <span class='slop-ngram-item'>nobody ever (13)</span> <span class='slop-ngram-item'>eleven hundred (13)</span> <span class='slop-ngram-item'>four minutes (13)</span> <span class='slop-ngram-item'>looked long (13)</span> <span class='slop-ngram-item'>nine days (12)</span> <span class='slop-ngram-item'>went still (12)</span> <span class='slop-ngram-item'>way look (12)</span> <span class='slop-ngram-item'>six days (12)</span> <span class='slop-ngram-item'>like woman (11)</span> <span class='slop-ngram-item'>nobody said (11)</span> <span class='slop-ngram-item'>every one (10)</span> <span class='slop-ngram-item'>like something (10)</span> <span class='slop-ngram-item'>went quiet (10)</span> <span class='slop-ngram-item'>looked way (10)</span> <span class='slop-ngram-item'>worst thing (10)</span> <span class='slop-ngram-item'>one time (9)</span> <span class='slop-ngram-item'>said one (9)</span> <span class='slop-ngram-item'>like hand (9)</span> <span class='slop-ngram-item'>four morning (9)</span> <span class='slop-ngram-item'>face something (9)</span> <span class='slop-ngram-item'>eleven years (9)</span> <span class='slop-ngram-item'>every day (8)</span> <span class='slop-ngram-item'>good day (8)</span> <span class='slop-ngram-item'>read twice (8)</span> <span class='slop-ngram-item'>forty seconds (8)</span>
+</div>
+<h4>Top Trigrams</h4>
+<div class='slop-section-items'>
+<span class='slop-ngram-item'>looked way look (8)</span> <span class='slop-ngram-item'>first time since (7)</span> <span class='slop-ngram-item'>neither us said (6)</span> <span class='slop-ngram-item'>looked long moment (6)</span> <span class='slop-ngram-item'>nobody said anything (5)</span> <span class='slop-ngram-item'>looked like man (5)</span> <span class='slop-ngram-item'>like held breath (5)</span> <span class='slop-ngram-item'>thing nobody tells (4)</span> <span class='slop-ngram-item'>heart going like (4)</span> <span class='slop-ngram-item'>asked three questions (3)</span> <span class='slop-ngram-item'>took way take (3)</span> <span class='slop-ngram-item'>one last time (3)</span> <span class='slop-ngram-item'>let go way (3)</span> <span class='slop-ngram-item'>thing anyone said (3)</span> <span class='slop-ngram-item'>put hand flat (3)</span> <span class='slop-ngram-item'>first time life (3)</span> <span class='slop-ngram-item'>said nothing nothing (3)</span> <span class='slop-ngram-item'>put hand mouth (3)</span> <span class='slop-ngram-item'>like man reading (3)</span> <span class='slop-ngram-item'>said heard say (3)</span>
+</div>
+
 ##### kimi-k3
 <h4>Most Similar To:</h4>
 <div class='slop-similar-section'>
 <div class='slop-similar'>claude-opus-4-8 (distance=0.709)</div>
+<div class='slop-similar'>glm-5.4 (distance=0.710)</div>
 <div class='slop-similar'>aion-3.5 (distance=0.716)</div>
 <div class='slop-similar'>GLM-5.3 (distance=0.720)</div>
 <div class='slop-similar'>claude-fable-5-1 (distance=0.724)</div>
-<div class='slop-similar'>claude-fable-5 (distance=0.728)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -882,9 +939,9 @@ const slopData = `
 <div class='slop-similar-section'>
 <div class='slop-similar'>gemini-3.5-flash (distance=0.740)</div>
 <div class='slop-similar'>gemini-4-argon (distance=0.766)</div>
+<div class='slop-similar'>gemini-4-carbon (distance=0.780)</div>
 <div class='slop-similar'>gemini-3.1-pro-preview (distance=0.826)</div>
 <div class='slop-similar'>moonshotai/Kimi-K2.6 (distance=0.841)</div>
-<div class='slop-similar'>zai-org/GLM-4.7 (distance=0.844)</div>
 </div>
 
 <h4>Top Repetitive Words</h4>
@@ -4176,6 +4233,31 @@ She didn’t feel alone (2)</span> <span class='slop-word-item'>watching the ste
 <span class='slop-ngram-item'>first time since (18)</span> <span class='slop-ngram-item'>closed eyes first (13)</span> <span class='slop-ngram-item'>one two three (11)</span> <span class='slop-ngram-item'>first feel like (11)</span> <span class='slop-ngram-item'>turned walked door (10)</span> <span class='slop-ngram-item'>eyes first time (10)</span> <span class='slop-ngram-item'>turned walked back (10)</span> <span class='slop-ngram-item'>stood walked door (9)</span> <span class='slop-ngram-item'>reached pocket took (8)</span> <span class='slop-ngram-item'>look need knew (8)</span> <span class='slop-ngram-item'>answer right away (8)</span> <span class='slop-ngram-item'>turned walked away (8)</span> <span class='slop-ngram-item'>say anything sat (7)</span> <span class='slop-ngram-item'>walked window looked (7)</span> <span class='slop-ngram-item'>stood walked window (7)</span> <span class='slop-ngram-item'>like heartbeat like (7)</span> <span class='slop-ngram-item'>say anything need (7)</span> <span class='slop-ngram-item'>turned last page (7)</span> <span class='slop-ngram-item'>breath held long (6)</span> <span class='slop-ngram-item'>need already knew (6)</span> <span class='slop-ngram-item'>first time feel (6)</span> <span class='slop-ngram-item'>feel alone felt (6)</span> <span class='slop-ngram-item'>sat waited next (6)</span> <span class='slop-ngram-item'>closed book put (6)</span> <span class='slop-ngram-item'>looked really looked (6)</span> <span class='slop-ngram-item'>warm hot cold (6)</span> <span class='slop-ngram-item'>sat listened silence (6)</span> <span class='slop-ngram-item'>walked door opened (6)</span> <span class='slop-ngram-item'>like breath held (5)</span> <span class='slop-ngram-item'>closed eyes let (5)</span>
 </div>
 
+##### thinkingmachines/Inkling-2-Mini
+<h4>Most Similar To:</h4>
+<div class='slop-similar-section'>
+<div class='slop-similar'>amazon/ergo-1.0 (distance=0.782)</div>
+<div class='slop-similar'>mistral-small-creative (distance=0.786)</div>
+<div class='slop-similar'>deepseek-v4.1-flash (distance=0.842)</div>
+<div class='slop-similar'>deepseek-ai/DeepSeek-V4-Flash (distance=0.844)</div>
+<div class='slop-similar'>minimax/minimax-m2.5 (distance=0.845)</div>
+</div>
+
+<h4>Top Repetitive Words</h4>
+<div class='slop-section-items'>
+<span class='slop-word-item'>frightened</span> <span class='slop-word-item'>elias</span> <span class='slop-word-item'>slept</span> <span class='slop-word-item'>mara</span> <span class='slop-word-item'>hours</span> <span class='slop-word-item'>honest</span> <span class='slop-word-item'>composure</span> <span class='slop-word-item'>somewhere</span> <span class='slop-word-item'>fear</span> <span class='slop-word-item'>leave</span> <span class='slop-word-item'>sent</span> <span class='slop-word-item'>confused</span> <span class='slop-word-item'>ignored</span> <span class='slop-word-item'>performing</span> <span class='slop-word-item'>looked</span> <span class='slop-word-item'>wanted</span> <span class='slop-word-item'>weight</span> <span class='slop-word-item'>alone</span> <span class='slop-word-item'>pressure</span> <span class='slop-word-item'>forgotten</span> <span class='slop-word-item'>thinking</span> <span class='slop-word-item'>unreadable</span> <span class='slop-word-item'>fact</span> <span class='slop-word-item'>tired</span> <span class='slop-word-item'>felt</span> <span class='slop-word-item'>books</span> <span class='slop-word-item'>said</span> <span class='slop-word-item'>performance</span> <span class='slop-word-item'>crate</span> <span class='slop-word-item'>anything</span> <span class='slop-word-item'>thought</span> <span class='slop-word-item'>crouched</span> <span class='slop-word-item'>trying</span> <span class='slop-word-item'>else</span> <span class='slop-word-item'>flickering</span> <span class='slop-word-item'>sighed</span> <span class='slop-word-item'>need</span> <span class='slop-word-item'>stark</span> <span class='slop-word-item'>stirred</span> <span class='slop-word-item'>paused</span> <span class='slop-word-item'>doorway</span> <span class='slop-word-item'>unspoken</span> <span class='slop-word-item'>anyone</span> <span class='slop-word-item'>something</span> <span class='slop-word-item'>trembling</span> <span class='slop-word-item'>alley</span> <span class='slop-word-item'>about</span> <span class='slop-word-item'>escaping</span> <span class='slop-word-item'>don&#x27;t</span> <span class='slop-word-item'>told</span>
+</div>
+<h4>Top Repetitive Phrases</h4>
+<p><i>No repetitive phrases found.</i></p>
+<h4>Top Bigrams</h4>
+<div class='slop-section-items'>
+<span class='slop-ngram-item'>said need (5038)</span> <span class='slop-ngram-item'>felt weight (2205)</span> <span class='slop-ngram-item'>leave said (2102)</span> <span class='slop-ngram-item'>said want (853)</span> <span class='slop-ngram-item'>said voice (163)</span> <span class='slop-ngram-item'>elias said (117)</span> <span class='slop-ngram-item'>feel weight (36)</span> <span class='slop-ngram-item'>could see (26)</span> <span class='slop-ngram-item'>going leave (19)</span> <span class='slop-ngram-item'>want want (18)</span> <span class='slop-ngram-item'>said going (16)</span> <span class='slop-ngram-item'>could feel (16)</span> <span class='slop-ngram-item'>write chapter (13)</span> <span class='slop-ngram-item'>mara looked (12)</span> <span class='slop-ngram-item'>table looked (12)</span> <span class='slop-ngram-item'>felt like (12)</span> <span class='slop-ngram-item'>eyes wide (11)</span> <span class='slop-ngram-item'>said know (11)</span> <span class='slop-ngram-item'>like something (10)</span> <span class='slop-ngram-item'>felt strange (10)</span> <span class='slop-ngram-item'>like anything (10)</span> <span class='slop-ngram-item'>something want (10)</span> <span class='slop-ngram-item'>said said (10)</span> <span class='slop-ngram-item'>something else (10)</span> <span class='slop-ngram-item'>heard sound (9)</span> <span class='slop-ngram-item'>look like (9)</span> <span class='slop-ngram-item'>like man (8)</span> <span class='slop-ngram-item'>want asked (8)</span> <span class='slop-ngram-item'>elias asked (7)</span> <span class='slop-ngram-item'>version chapter (7)</span>
+</div>
+<h4>Top Trigrams</h4>
+<div class='slop-section-items'>
+<span class='slop-ngram-item'>want asked want (5)</span>
+</div>
+
 ##### meta-llama/Llama-4-Scout-17B-16E-Instruct
 <h4>Most Similar To:</h4>
 <div class='slop-similar-section'>
@@ -4390,6 +4472,33 @@ She didn’t feel alone (2)</span> <span class='slop-word-item'>watching the ste
 <h4>Top Trigrams</h4>
 <div class='slop-section-items'>
 <span class='slop-ngram-item'>said voice low (74)</span> <span class='slop-ngram-item'>like living thing (68)</span> <span class='slop-ngram-item'>air thick scent (60)</span> <span class='slop-ngram-item'>voice whisper carried (60)</span> <span class='slop-ngram-item'>whisper carried weight (60)</span> <span class='slop-ngram-item'>spent years trying (60)</span> <span class='slop-ngram-item'>air felt heavier (51)</span> <span class='slop-ngram-item'>voice low gravelly (50)</span> <span class='slop-ngram-item'>elara breath caught (42)</span> <span class='slop-ngram-item'>presence constant unspoken (42)</span> <span class='slop-ngram-item'>stepped closer voice (40)</span> <span class='slop-ngram-item'>making feel like (36)</span> <span class='slop-ngram-item'>voice quiet firm (35)</span> <span class='slop-ngram-item'>way moved like (32)</span> <span class='slop-ngram-item'>voice low almost (32)</span> <span class='slop-ngram-item'>way felt like (31)</span> <span class='slop-ngram-item'>spent life chasing (30)</span> <span class='slop-ngram-item'>elara heart pounded (28)</span> <span class='slop-ngram-item'>hands clenched fists (28)</span> <span class='slop-ngram-item'>always place secrets (28)</span> <span class='slop-ngram-item'>voice low measured (26)</span> <span class='slop-ngram-item'>fingers tightened around (25)</span> <span class='slop-ngram-item'>could feel weight (24)</span> <span class='slop-ngram-item'>said voice trembling (23)</span> <span class='slop-ngram-item'>like second skin (21)</span> <span class='slop-ngram-item'>eyes flickered something (21)</span> <span class='slop-ngram-item'>said voice quieter (21)</span> <span class='slop-ngram-item'>shadows seemed stretch (20)</span> <span class='slop-ngram-item'>stepped forward voice (18)</span> <span class='slop-ngram-item'>casting long shadows (17)</span>
+</div>
+
+##### amazon/ergo-1.0
+<h4>Most Similar To:</h4>
+<div class='slop-similar-section'>
+<div class='slop-similar'>claude-opus-5-5 (distance=0.755)</div>
+<div class='slop-similar'>claude-fable-5-1 (distance=0.759)</div>
+<div class='slop-similar'>claude-opus-4-7 (distance=0.769)</div>
+<div class='slop-similar'>thinkingmachines/Inkling-2-Mini (distance=0.782)</div>
+<div class='slop-similar'>mistral-small-creative (distance=0.796)</div>
+</div>
+
+<h4>Top Repetitive Words</h4>
+<div class='slop-section-items'>
+<span class='slop-word-item'>mara</span> <span class='slop-word-item'>creaked</span> <span class='slop-word-item'>rook</span> <span class='slop-word-item'>stockroom</span> <span class='slop-word-item'>duvet</span> <span class='slop-word-item'>nell</span> <span class='slop-word-item'>nodded</span> <span class='slop-word-item'>crate</span> <span class='slop-word-item'>leaned</span> <span class='slop-word-item'>folded</span> <span class='slop-word-item'>ledger</span> <span class='slop-word-item'>tightened</span> <span class='slop-word-item'>rubbed</span> <span class='slop-word-item'>breathed</span> <span class='slop-word-item'>glanced</span> <span class='slop-word-item'>smelled</span> <span class='slop-word-item'>humming</span> <span class='slop-word-item'>crawled</span> <span class='slop-word-item'>beside</span> <span class='slop-word-item'>spoon</span> <span class='slop-word-item'>stared</span> <span class='slop-word-item'>bakery</span> <span class='slop-word-item'>wrists</span> <span class='slop-word-item'>cupboard</span> <span class='slop-word-item'>harness</span> <span class='slop-word-item'>swore</span> <span class='slop-word-item'>swung</span> <span class='slop-word-item'>tore</span> <span class='slop-word-item'>curtain</span> <span class='slop-word-item'>downstairs</span> <span class='slop-word-item'>heel</span> <span class='slop-word-item'>curtains</span> <span class='slop-word-item'>kettle</span> <span class='slop-word-item'>packet</span> <span class='slop-word-item'>climbed</span> <span class='slop-word-item'>slid</span> <span class='slop-word-item'>cloth</span> <span class='slop-word-item'>waited</span> <span class='slop-word-item'>damp</span> <span class='slop-word-item'>beneath</span> <span class='slop-word-item'>shelves</span> <span class='slop-word-item'>looked</span> <span class='slop-word-item'>shouted</span> <span class='slop-word-item'>laughed</span> <span class='slop-word-item'>freezer</span> <span class='slop-word-item'>stood</span> <span class='slop-word-item'>thumb</span> <span class='slop-word-item'>pencil</span> <span class='slop-word-item'>fence</span> <span class='slop-word-item'>knife</span>
+</div>
+<h4>Top Repetitive Phrases</h4>
+<div class='slop-section-items'>
+<span class='slop-word-item'>put one hand (6)</span> <span class='slop-word-item'>rubbed his thumb along (3)</span> <span class='slop-word-item'>could see one (2)</span> <span class='slop-word-item'>put them on with one hand (1)</span> <span class='slop-word-item'>rubbed her thumb along (1)</span>
+</div>
+<h4>Top Bigrams</h4>
+<div class='slop-section-items'>
+<span class='slop-ngram-item'>mara said (29)</span> <span class='slop-ngram-item'>one hand (21)</span> <span class='slop-ngram-item'>said looked (21)</span> <span class='slop-ngram-item'>came back (18)</span> <span class='slop-ngram-item'>went back (16)</span> <span class='slop-ngram-item'>said nothing (15)</span> <span class='slop-ngram-item'>could see (14)</span> <span class='slop-ngram-item'>mara looked (13)</span> <span class='slop-ngram-item'>one side (12)</span> <span class='slop-ngram-item'>sat back (11)</span> <span class='slop-ngram-item'>let go (11)</span> <span class='slop-ngram-item'>first time (11)</span> <span class='slop-ngram-item'>mara took (10)</span> <span class='slop-ngram-item'>neither us (10)</span> <span class='slop-ngram-item'>put hand (10)</span> <span class='slop-ngram-item'>right said (9)</span> <span class='slop-ngram-item'>put one (8)</span> <span class='slop-ngram-item'>looked toward (8)</span> <span class='slop-ngram-item'>door opened (8)</span> <span class='slop-ngram-item'>looked towards (7)</span> <span class='slop-ngram-item'>took one (7)</span> <span class='slop-ngram-item'>back door (7)</span> <span class='slop-ngram-item'>one said (7)</span> <span class='slop-ngram-item'>said got (7)</span> <span class='slop-ngram-item'>said going (7)</span> <span class='slop-ngram-item'>looked back (7)</span> <span class='slop-ngram-item'>said something (6)</span> <span class='slop-ngram-item'>face changed (6)</span> <span class='slop-ngram-item'>said turned (6)</span> <span class='slop-ngram-item'>said took (6)</span>
+</div>
+<h4>Top Trigrams</h4>
+<div class='slop-section-items'>
+<span class='slop-ngram-item'>put one hand (7)</span> <span class='slop-ngram-item'>rubbed thumb along (4)</span> <span class='slop-ngram-item'>could see one (3)</span>
 </div>
 `;
 
